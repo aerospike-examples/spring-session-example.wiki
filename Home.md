@@ -8,4 +8,5 @@ Spring Session provides the following features:
 * Multiple Browser Sessions - Spring Session supports managing multiple users' sessions in a single browser instance (i.e. multiple authenticated accounts similar to Google).
 * RESTful APIs - Spring Session allows providing session ids in headers to work with RESTful APIs.
 * WebSocket - provides the ability to keep the HttpSession alive when receiving WebSocket messages.
+
 [Spring Session Aerospike](https://github.com/aerospike-community/spring-session-aerospike) extends Spring Session to add support for storing user sessions in an Aerospike database cluster.
